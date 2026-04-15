@@ -1,63 +1,77 @@
-# Sistema de Testes Unitários em C#
+# 🧪 Testes Unitários em C# com xUnit
 
-## Visão Geral
-Este projeto aplica testes unitários em um sistema C# para garantir a qualidade e confiabilidade do código. Desenvolvido como parte da Trilha .NET da DIO, o projeto foca na implementação de testes usando xUnit, cobrindo cenários positivos e negativos.
+## 🚀 Descrição
 
-## Funcionalidades Principais
-- Implementação de testes unitários para validações de listas e strings  
-- Cobertura de cenários positivos e negativos  
-- Identificação e prevenção de regressões no sistema  
-- Execução de testes automatizados com **xUnit**  
+Projeto focado na implementação de testes unitários em C#, utilizando xUnit para validação de regras de negócio e garantia de qualidade de código.
 
-## Classes e Métodos do Projeto Console
+---
 
-**Classe ValidacoesLista** – realiza validações em listas de inteiros:
+## 🧠 Problema resolvido
 
-| Método                       | Objetivo                                                                                                                |
-|-------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| RemoverNumerosNegativos      | Retorna uma nova lista contendo apenas números positivos                                                               |
-| ListaContemDeterminadoNumero | Verifica se um determinado número está presente na lista                                                               |
-| MultiplicarNumerosLista      | Retorna uma nova lista com os elementos multiplicados por um número específico                                        |
-| RetornarMaiorNumeroLista     | Retorna o maior número da lista                                                                                         |
-| RetornarMenorNumeroLista     | Retorna o menor número da lista                                                                                         |
+Garantir que métodos de validação funcionem corretamente em diferentes cenários, prevenindo erros e regressões no sistema.
 
-**Classe ValidacoesString** – realiza validações em strings:
+---
 
-| Método                       | Objetivo                                                                                                                |
-|-------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| RetornarQuantidadeCaracteres | Retorna a quantidade de caracteres em um texto                                                                         |
-| ContemCaractere              | Retorna verdadeiro ou falso se um trecho específico está presente no texto                                             |
-| TextoTerminaCom              | Retorna verdadeiro ou falso se o texto termina com um trecho específico                                               |
+## 🛠 Tecnologias
 
-## Classes e Métodos do Projeto de Teste
+* C#
+* .NET
+* xUnit
 
-**ValidacoesListaTests** – testa a classe `ValidacoesLista`:
+---
 
-| Método de teste                               | Resultado esperado                                                                                          |
-|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------|
-| DeveRemoverNumerosNegativosDeUmaLista         | Retorna apenas os números positivos da lista                                                              |
-| DeveConterONumero9NaLista                     | Retorna verdadeiro se o número 9 estiver presente                                                         |
-| NaoDeveConterONumero10NaLista                 | Retorna falso se o número 10 não estiver presente                                                         |
-| DeveMultiplicarOsElementosDaListaPor2         | Retorna a lista com todos os elementos multiplicados por 2                                                |
-| DeveRetornar9ComoMaiorNumeroDaLista           | Retorna o maior número da lista (9 neste caso)                                                            |
-| DeveRetornarOitoNegativoComoMenorNumeroDaList | Retorna o menor número da lista (-8 neste caso)                                                           |
+## ⚙️ Estrutura do projeto
 
-**ValidacoesStringTests** – testa a classe `ValidacoesString`:
+* **Projeto Console** → contém a lógica de validação
+* **Projeto de Testes** → contém os testes automatizados
 
-| Método de teste                                  | Resultado esperado                                                                                       |
-|-------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| DeveRetornar6QuantidadeCaracteresDaPalavraMatrix | Retorna 6 ao passar o texto "Matrix"                                                                    |
-| DeveContemAPalavraQualquerNoTexto                | Retorna verdadeiro se a palavra "qualquer" estiver presente no texto                                     |
-| NaoDeveConterAPalavraTesteNoTexto               | Retorna falso se a palavra "teste" não estiver presente no texto                                         |
-| TextoDeveTerminarComAPalavraProcurado           | Retorna verdadeiro se o texto termina com a palavra "procurado"                                         |
+![Estrutura](Imagens/projeto.png)
 
-## Estrutura do Projeto
-O projeto está organizado em dois projetos principais:  
+---
 
-- Projeto Console – contém as classes e métodos de validação  
-- Projeto de Teste (xUnit) – contém os testes unitários a serem implementados  
+## 🔍 Funcionalidades testadas
 
-![Estrutura do Projeto](Imagens/projeto.png)
+### 📊 Validações em listas
 
-## Solução
-Os testes estão parcialmente implementados. Para concluir o projeto, implemente os métodos comentados com "TODO", garantindo que todos os testes descritos acima funcionem corretamente.
+* Remoção de números negativos
+* Verificação de existência de elementos
+* Multiplicação de valores
+* Identificação de maior e menor número
+
+### 🔤 Validações em strings
+
+* Contagem de caracteres
+* Verificação de conteúdo
+* Validação de final de texto
+
+---
+
+## ✅ Tipos de testes implementados
+
+* Cenários positivos
+* Cenários negativos
+* Validação de comportamento esperado
+
+---
+
+## ▶️ Como executar os testes
+
+```bash
+dotnet test
+```
+
+---
+
+## 🎯 Objetivo do projeto
+
+Aplicar testes unitários para validar regras de negócio e aumentar a confiabilidade do código.
+
+---
+
+## 📈 Melhorias futuras
+
+* Aumento da cobertura de testes
+* Testes com dados dinâmicos
+* Integração com pipeline CI/CD
+
+---
